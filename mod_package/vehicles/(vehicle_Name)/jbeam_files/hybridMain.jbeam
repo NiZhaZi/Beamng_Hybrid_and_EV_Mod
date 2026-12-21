@@ -39,6 +39,7 @@
 		"controller": [
 			["fileName"],
 			["lightControl/lights"],
+			["hybridStallControl"]
 		],
 		"vehicleController": {
 			"topSpeedLimitReverse": "$=$LimitReverse/3.6",
