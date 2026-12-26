@@ -68,7 +68,7 @@
 			//torque converter
 			"torqueConverterLockupRPM": 1050, //RPM above which lockup starts to engage
 			"torqueConverterLockupRange": 1190, //RPM range that lockup closes over. Default is lockupRPM * 0.2
-			"torqueConverterLockupMinGear": 3, //Minimum gear that lockup will engage in
+			"torqueConverterLockupMinGear": 1, //Minimum gear that lockup will engage in
 			"torqueConverterLockupRate": 5, //Value of 5 means finished in 1/5 seconds
 
 			"calculateOptimalLoadShiftPoints": true //The high shift points ones can be auto calculated
